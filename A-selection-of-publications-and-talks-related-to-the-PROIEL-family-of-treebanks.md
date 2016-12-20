@@ -1,6 +1,6 @@
 # Overviews of the PROIEL-family of treebanking
 
-* Haug, Dag Trygve Truslew, Hanne M. Eckhoff, Marek Majer, and Eirik Welo. 2009. "Breaking down and putting back together: Analysis and synthesis of New Testament Greek". _Journal of Greek Linguistics_ 9: 56-92. [10.1163/156658409X12529372103308](https://doi.org/10.1163/156658409X12529372103308)
+* Haug, Dag Trygve Truslew, Hanne M. Eckhoff, Marek Majer, and Eirik Welo. 2009. "Breaking down and putting back together: Analysis and synthesis of New Testament Greek". _Journal of Greek Linguistics_ 9: 56-92.
 
 # On automatic tagging and parsing
 
